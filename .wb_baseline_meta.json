@@ -1,0 +1,6 @@
+{
+  "commit_sha": "e9f13843e5622743836285f31a9dd4aaf706f456",
+  "resolution_source": "repo_seed",
+  "skip_reason": null,
+  "note": "First commit baseline on PY_C_CPP for diff-cover (Coverage Delta)."
+}
